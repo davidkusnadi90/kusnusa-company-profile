@@ -1,13 +1,14 @@
 "use client";
 
 import Image from "next/image";
-import { Lang } from "@/lib/content";
+import { content, Lang } from "@/lib/content";
 
 type Props = {
   lang: Lang;
   setLang: (lang: Lang) => void;
-  t: any;
+  t: (typeof content)["id"];
 };
+
 
 export default function Navbar({ lang, setLang, t }: Props) {
   return (

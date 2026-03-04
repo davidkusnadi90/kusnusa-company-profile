@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 
@@ -16,7 +15,7 @@ const geistMono = localFont({
 export const metadata = {
   title: "Kusnusa Investama | Investasi UMKM",
   description:
-    "Holding Company yang berfokus pada Investasi dan Pengembangan UMKM di Indonesia.",
+    "Holding Company focused on Investment and MSME development.",
 };
 
 export default function RootLayout({

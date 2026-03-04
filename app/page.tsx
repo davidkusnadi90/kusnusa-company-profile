@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import { content, Lang } from "@/lib/content";
-
+import Image from "next/image";
 
 export default function Home() {
   const [lang, setLang] = useState<Lang>("id");
@@ -78,12 +78,15 @@ export default function Home() {
           </div>
 
           {/* Image */}
+          
           <div>
-            <img
-              src="/about.JPG"
-              alt="Kusnusa Investama Office"
-              className="rounded-xl shadow-lg object-cover w-full h-[400px]"
-            />
+            <Image
+            src="/about.jpg"
+            alt="Kusnusa Investama Office"
+            width={600}
+            height={400}
+            className="rounded-xl shadow-lg object-cover w-full h-[400px]"
+          />
           </div>
 
         </div>
