@@ -47,7 +47,7 @@ export const content = {
       intro2:
         "Silakan kirimkan cerita singkat mengenai bisnis Anda, termasuk latar belakang usaha, perkembangan yang telah dicapai, serta rencana pengembangan ke depan. Tim kami akan meninjau setiap pengajuan secara menyeluruh untuk melihat potensi kolaborasi yang dapat dibangun bersama.",
       emailLabel: "Kirimkan informasi tersebut melalui email ke:",
-      email: "ck.kniboost@gmail.com",
+      email: "umkm@kusnusa.co.id",
       phone: "628133072465",
       whatsappText:
         "Atau hubungi kami langsung melalui WhatsApp untuk mendapatkan informasi lebih lanjut mengenai program ini.",
@@ -122,7 +122,7 @@ export const content = {
       intro2:
         "Please send us a brief introduction about yourself and your business, including the background of the business, achievements so far, and your future development plans. Our team will carefully review every submission to evaluate potential partnership opportunities.",
       emailLabel: "Please send your information to:",
-      email: "ck.kniboost@gmail.com",
+      email: "umkm@kusnusa.co.id",
       phone: "628133072465",
       whatsappText: "Alternatively, you may contact us directly via WhatsApp for more information about the program.",
       whatsappButton: "Contact via WhatsApp",
